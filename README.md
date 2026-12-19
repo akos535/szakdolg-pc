@@ -6,3 +6,6 @@
 3. A szerver első indításnál engedélyezze a hálózati kommunikációt.
 
 A számítógépnek és a telefonnak ugyanazon a hálózaton kell lennie!
+
+A kapcsolódó Android-alkalmazás:
+- https://github.com/akos535/szakdolg-telefon

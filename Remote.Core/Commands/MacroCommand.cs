@@ -13,6 +13,7 @@ internal class MacroCommand : ICommand
     {
         _stepHandler = new CommandHandler(supportedCommands);
     }
+
     public string Type => "macro.execute";
 
     public async Task ExecuteAsync(JsonElement payload, CancellationToken cancellationToken)
@@ -21,7 +22,7 @@ internal class MacroCommand : ICommand
             !payload.TryGetProperty("steps", out JsonElement steps)|| 
             steps.ValueKind != JsonValueKind.Array)
         {
-            throw new ArgumentException("Not an array");
+            throw new ArgumentException("Invalid payload");
         } 
 
         if(steps.GetArrayLength() > MaximumSteps)
